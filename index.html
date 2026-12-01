@@ -215,7 +215,7 @@
     }
 
     .thumb {
-      height: 170px;
+      height: 210px;
       background: linear-gradient(135deg, #0b1220 0%, #132036 100%);
       display: flex;
       align-items: center;
@@ -228,7 +228,10 @@
     .thumb img {
       width: 100%;
       height: 100%;
-      object-fit: cover;
+      object-fit: contain;
+      background: #fff;
+      padding: 10px;
+      box-sizing: border-box;
       display: block;
     }
 
